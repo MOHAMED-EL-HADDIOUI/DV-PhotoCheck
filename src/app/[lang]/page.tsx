@@ -207,6 +207,32 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="border-b border-border/75 bg-[#faf9f4] dark:bg-[#101a16]">
+        <div className="container-page py-20 sm:py-24">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-[0.6875rem] font-bold uppercase tracking-[0.16em] text-primary">
+              <T k="Watch DV PhotoCheck in action" />
+            </p>
+            <h2 className="mt-3 font-serif text-[2.2rem] font-semibold leading-[1.06] tracking-[-0.035em] sm:text-[2.75rem]">
+              <T k="See the privacy-first workflow" />
+            </h2>
+            <p className="mt-4 text-[0.9375rem] leading-6 text-muted-foreground">
+              <T k="A short product walkthrough showing local analysis, exact export, and the full independent-tool disclaimer." />
+            </p>
+          </div>
+          <figure className="mx-auto mt-10 max-w-5xl overflow-hidden rounded-[1.75rem] border border-border bg-black shadow-panel">
+            <video
+              className="block aspect-video w-full"
+              controls
+              playsInline
+              preload="metadata"
+              poster="/demo-poster.jpg"
+              src="/demo.mp4"
+            />
+          </figure>
+        </div>
+      </section>
+
       <section className="container-page py-20 sm:py-24">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-[0.6875rem] font-bold uppercase tracking-[0.16em] text-primary">

@@ -1063,4 +1063,7 @@ export const es: Record<string, string> = {
   "No active requirements profile is configured.": "No se ha configurado ningún perfil de requisitos activo.",
   "This report is an independent assessment, not a determination by the U.S. Department of State. A passing result does not guarantee acceptance.": "Este informe es una evaluación independiente, no una determinación del Departamento de Estado de los Estados Unidos. Un resultado aprobado no garantiza la aceptación.",
   "No photo, face crop, or biometric template is included in this report. Only rule results and the measurements listed below are present.": "Este informe no incluye foto, recorte facial ni plantilla biométrica. Solo están presentes los resultados de las reglas y las mediciones que se indican a continuación.",
+  "Watch DV PhotoCheck in action": "Mira DV PhotoCheck en acción",
+  "See the privacy-first workflow": "Descubre el flujo que protege tu privacidad",
+  "A short product walkthrough showing local analysis, exact export, and the full independent-tool disclaimer.": "Un breve recorrido del producto que muestra el análisis local, la exportación exacta y el aviso completo de herramienta independiente.",
 };
